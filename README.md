@@ -4,7 +4,7 @@ A responsive personal portfolio built with plain HTML, CSS, and JavaScript. It h
 
 ## Preview locally
 
-Open `index.html` in a browser. To publish it, upload the folder to a static host such as GitHub Pages.
+Open `index.html` in a browser to preview the site. To publish it, deploy the complete folder to a static host such as GitHub Pages and keep the file and folder paths unchanged.
 
 ## Files
 
@@ -17,6 +17,6 @@ Open `index.html` in a browser. To publish it, upload the folder to a static hos
 
 ## Design
 
-Dreamy, minimal style: soft lavender background with slowly drifting light, deep plum text, Fraunces for headings and Manrope for body text, and rounded translucent cards. Animations are turned off for visitors who prefer reduced motion.
+The site uses a soft lavender palette, deep plum text, Fraunces headings, Manrope body text, and rounded translucent cards. Motion effects are disabled for visitors who prefer reduced motion.
 
-Project summaries and repository links are based on the public GitHub repositories and the supplied CV. RootCTNet is in the Research section as the undergraduate thesis; Selected Work contains the software projects. The COMPAS 2026 paper links to its AIUB research record; add a proceedings or DOI link if one is available.
+The portfolio highlights selected software projects, undergraduate thesis work, and the COMPAS 2026 conference paper. Project links point to their public repositories or the AIUB research record.
